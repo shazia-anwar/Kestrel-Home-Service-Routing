@@ -125,6 +125,7 @@ Kestrel Home Service Routing/
 The Streamlit interface allows employees to enter customer request details.
 
 ![Input Form](screenshots/input/input_form.png)
+![Input Form](screenshots/input/input_form1.png)
 
 ### 2. Prediction Output
 
