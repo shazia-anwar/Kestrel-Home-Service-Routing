@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Original confidential assessment data
+data/
+
+# Original confidential client documents
+docs/ops-policy.pdf
+docs/email-thread.txt
+docs/README.txt
+
+# Temporary files
+*.log
+*.tmp

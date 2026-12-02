@@ -1,0 +1,63 @@
+KESTREL HOME - SERVICE REQUEST ROUTING
+MODEL EVALUATION REPORT
+
+1. DATASET SUMMARY
+Training records: 10,822
+Training split: 8,657
+Validation records: 2,165
+Test requests: 2,178
+Number of service teams: 7
+
+2. VALIDATION METHODOLOGY
+A chronological 80/20 split was used.
+Earlier records were used for training.
+Later records were used for validation.
+Training data dates: 01-Apr-2025 to 30-Jun-2026.
+Test requests are from July 2026 onward.
+
+3. MODEL DETAILS
+Algorithm: Logistic Regression
+Text features: TF-IDF with unigrams and bigrams.
+Categorical features: One-hot encoding.
+Numeric features: Standardized date/time features.
+Class balancing: Enabled.
+
+4. VALIDATION PERFORMANCE
+Accuracy: 82.22%
+Error rate: 17.78%
+Correct predictions: 1,780
+Incorrect predictions: 385
+
+5. CLASS-WISE F1 SCORES
+Billing: 0.81
+Filters & Consumables: 0.76
+Installs & Demo: 0.85
+Product Advice: 0.81
+Repairs: 0.86
+Returns & Replacement: 0.83
+Warranty Claims: 0.79
+
+6. COMMON ROUTING ERRORS
+Repairs -> Filters & Consumables: 21
+Repairs -> Billing: 20
+Repairs -> Warranty Claims: 20
+Installs & Demo -> Billing: 15
+Returns & Replacement -> Filters & Consumables: 14
+
+7. ESTIMATED BUSINESS IMPACT
+Assumed misrouting cost: Rs. 565 per case.
+Validation misroutes: 385.
+Estimated validation misroute cost exposure: Rs. 2,17,525.
+
+This is an estimate, not measured savings or actual financial loss.
+
+8. TESTING
+FastAPI home endpoint: Passed.
+FastAPI prediction endpoint: Passed.
+Streamlit UI: Manually tested successfully.
+Test predictions generated: 2,178.
+
+9. LIMITATIONS
+Validation performance may differ from hidden test performance.
+Low-confidence predictions require employee review.
+The model is a decision-support prototype, not a fully autonomous routing system.

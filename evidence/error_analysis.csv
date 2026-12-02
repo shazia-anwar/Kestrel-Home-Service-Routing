@@ -1,0 +1,2166 @@
+actual_team,predicted_team,correct,error_type
+Repairs,Repairs,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Billing,False,Filters & Consumables -> Billing
+Billing,Billing,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Product Advice,Repairs,False,Product Advice -> Repairs
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Billing,Warranty Claims,False,Billing -> Warranty Claims
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Warranty Claims,False,Installs & Demo -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Product Advice,False,Billing -> Product Advice
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Product Advice,Repairs,False,Product Advice -> Repairs
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Repairs,False,Billing -> Repairs
+Billing,Billing,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Product Advice,Billing,False,Product Advice -> Billing
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Warranty Claims,False,Installs & Demo -> Warranty Claims
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Billing,Billing,True,Correct
+Filters & Consumables,Installs & Demo,False,Filters & Consumables -> Installs & Demo
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Installs & Demo,False,Filters & Consumables -> Installs & Demo
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Product Advice,Product Advice,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Warranty Claims,False,Installs & Demo -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Billing,Returns & Replacement,False,Billing -> Returns & Replacement
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Repairs,Repairs,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Returns & Replacement,False,Billing -> Returns & Replacement
+Repairs,Billing,False,Repairs -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Warranty Claims,Product Advice,False,Warranty Claims -> Product Advice
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Repairs,False,Billing -> Repairs
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Billing,Billing,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Billing,False,Filters & Consumables -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Returns & Replacement,False,Filters & Consumables -> Returns & Replacement
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Billing,False,Filters & Consumables -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Billing,Billing,True,Correct
+Filters & Consumables,Returns & Replacement,False,Filters & Consumables -> Returns & Replacement
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Billing,False,Product Advice -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Product Advice,False,Billing -> Product Advice
+Repairs,Product Advice,False,Repairs -> Product Advice
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Repairs,Repairs,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Warranty Claims,False,Billing -> Warranty Claims
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Repairs,False,Installs & Demo -> Repairs
+Billing,Billing,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Billing,Billing,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Product Advice,False,Warranty Claims -> Product Advice
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Repairs,False,Billing -> Repairs
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Repairs,Repairs,True,Correct
+Product Advice,Billing,False,Product Advice -> Billing
+Repairs,Billing,False,Repairs -> Billing
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Product Advice,False,Warranty Claims -> Product Advice
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Filters & Consumables,Installs & Demo,False,Filters & Consumables -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Warranty Claims,False,Installs & Demo -> Warranty Claims
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Billing,False,Product Advice -> Billing
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Returns & Replacement,False,Filters & Consumables -> Returns & Replacement
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Billing,Billing,True,Correct
+Returns & Replacement,Installs & Demo,False,Returns & Replacement -> Installs & Demo
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Filters & Consumables,Repairs,False,Filters & Consumables -> Repairs
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Filters & Consumables,Installs & Demo,False,Filters & Consumables -> Installs & Demo
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Billing,False,Product Advice -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Product Advice,Billing,False,Product Advice -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Billing,Billing,True,Correct
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Installs & Demo,False,Filters & Consumables -> Installs & Demo
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Repairs,Repairs,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Installs & Demo,False,Product Advice -> Installs & Demo
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Installs & Demo,False,Product Advice -> Installs & Demo
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Installs & Demo,False,Returns & Replacement -> Installs & Demo
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Repairs,Product Advice,False,Repairs -> Product Advice
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Returns & Replacement,False,Billing -> Returns & Replacement
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Repairs,False,Filters & Consumables -> Repairs
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Product Advice,False,Billing -> Product Advice
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Returns & Replacement,False,Billing -> Returns & Replacement
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Billing,False,Product Advice -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Warranty Claims,False,Installs & Demo -> Warranty Claims
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Product Advice,False,Filters & Consumables -> Product Advice
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Repairs,False,Installs & Demo -> Repairs
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Billing,Billing,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Filters & Consumables,Repairs,False,Filters & Consumables -> Repairs
+Product Advice,Repairs,False,Product Advice -> Repairs
+Product Advice,Installs & Demo,False,Product Advice -> Installs & Demo
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Returns & Replacement,Installs & Demo,False,Returns & Replacement -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Filters & Consumables,False,Repairs -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Filters & Consumables,Installs & Demo,False,Filters & Consumables -> Installs & Demo
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Filters & Consumables,False,Billing -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Repairs,False,Warranty Claims -> Repairs
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Installs & Demo,False,Product Advice -> Installs & Demo
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Product Advice,False,Repairs -> Product Advice
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Warranty Claims,Warranty Claims,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Billing,Billing,True,Correct
+Returns & Replacement,Installs & Demo,False,Returns & Replacement -> Installs & Demo
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Returns & Replacement,False,Installs & Demo -> Returns & Replacement
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Warranty Claims,Product Advice,False,Warranty Claims -> Product Advice
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Repairs,False,Installs & Demo -> Repairs
+Repairs,Repairs,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Product Advice,Product Advice,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Installs & Demo,False,Product Advice -> Installs & Demo
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Billing,False,Filters & Consumables -> Billing
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Billing,Product Advice,False,Billing -> Product Advice
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Returns & Replacement,False,Repairs -> Returns & Replacement
+Returns & Replacement,Installs & Demo,False,Returns & Replacement -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Billing,False,Returns & Replacement -> Billing
+Warranty Claims,Filters & Consumables,False,Warranty Claims -> Filters & Consumables
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Filters & Consumables,False,Product Advice -> Filters & Consumables
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Installs & Demo,False,Returns & Replacement -> Installs & Demo
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Returns & Replacement,False,Warranty Claims -> Returns & Replacement
+Returns & Replacement,Product Advice,False,Returns & Replacement -> Product Advice
+Returns & Replacement,Repairs,False,Returns & Replacement -> Repairs
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Warranty Claims,False,Filters & Consumables -> Warranty Claims
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Billing,False,Product Advice -> Billing
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Billing,False,Installs & Demo -> Billing
+Billing,Repairs,False,Billing -> Repairs
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Billing,False,Warranty Claims -> Billing
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Repairs,False,Product Advice -> Repairs
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Product Advice,False,Installs & Demo -> Product Advice
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Filters & Consumables,False,Returns & Replacement -> Filters & Consumables
+Billing,Installs & Demo,False,Billing -> Installs & Demo
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Installs & Demo,False,Repairs -> Installs & Demo
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Billing,Billing,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Repairs,Repairs,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Product Advice,Product Advice,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Filters & Consumables,Billing,False,Filters & Consumables -> Billing
+Repairs,Billing,False,Repairs -> Billing
+Returns & Replacement,Warranty Claims,False,Returns & Replacement -> Warranty Claims
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Billing,False,Repairs -> Billing
+Installs & Demo,Repairs,False,Installs & Demo -> Repairs
+Warranty Claims,Warranty Claims,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Installs & Demo,Repairs,False,Installs & Demo -> Repairs
+Product Advice,Installs & Demo,False,Product Advice -> Installs & Demo
+Warranty Claims,Warranty Claims,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Warranty Claims,Product Advice,False,Warranty Claims -> Product Advice
+Installs & Demo,Filters & Consumables,False,Installs & Demo -> Filters & Consumables
+Billing,Billing,True,Correct
+Billing,Billing,True,Correct
+Repairs,Repairs,True,Correct
+Billing,Billing,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Warranty Claims,Product Advice,False,Warranty Claims -> Product Advice
+Filters & Consumables,Filters & Consumables,True,Correct
+Product Advice,Product Advice,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Billing,Warranty Claims,False,Billing -> Warranty Claims
+Product Advice,Product Advice,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Product Advice,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Filters & Consumables,Billing,False,Filters & Consumables -> Billing
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Filters & Consumables,Filters & Consumables,True,Correct
+Repairs,Repairs,True,Correct
+Repairs,Repairs,True,Correct
+Warranty Claims,Warranty Claims,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Product Advice,Returns & Replacement,False,Product Advice -> Returns & Replacement
+Returns & Replacement,Returns & Replacement,True,Correct
+Billing,Billing,True,Correct
+Repairs,Warranty Claims,False,Repairs -> Warranty Claims
+Repairs,Repairs,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
+Product Advice,Warranty Claims,False,Product Advice -> Warranty Claims
+Returns & Replacement,Returns & Replacement,True,Correct
+Warranty Claims,Installs & Demo,False,Warranty Claims -> Installs & Demo
+Returns & Replacement,Returns & Replacement,True,Correct
+Installs & Demo,Installs & Demo,True,Correct
+Returns & Replacement,Returns & Replacement,True,Correct
