@@ -65,14 +65,17 @@ The validation accuracy does not guarantee hidden-test accuracy.
 
 ```text
 Kestrel Home Service Routing/
+│
 ├── data/
 │   ├── train.csv
 │   ├── test_unlabelled.csv
 │   ├── resolution_log.csv
 │   ├── teams.csv
 │   └── sample_submission.csv
+│
 ├── models/
-│   ├── best_model.pkl
+│   └── best_model.pkl
+│
 ├── src/
 │   ├── data_exploration.py
 │   ├── data_preprocessing.py
@@ -81,26 +84,53 @@ Kestrel Home Service Routing/
 │   ├── predict.py
 │   ├── explain_prediction.py
 │   └── generate_predictions.py
+│
 ├── app/
 │   ├── main.py
 │   └── streamlit_app.py
+│
 ├── tests/
 │   └── test_api.py
+│
 ├── evidence/
 │   ├── confusion_matrix.csv
 │   ├── error_analysis.csv
 │   ├── evaluation_report.csv
-│   ├── evaluation_report.txt
+│   └── evaluation_report.txt
+│
+├── screenshots/
+│   ├── input/
+│   │   ├── input_form.png
+│   │   └── input_form1.png
+│   │
+│   └── output/
+│       └── prediction_result.png
+│
 ├── docs/
 │   ├── business_memo.md
 │   ├── email-thread.txt
 │   ├── ops-policy.pdf
 │   └── README.txt
+│
 ├── predictions.csv
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
+
+## Application Screenshots
+
+### 1. Input Form
+
+The Streamlit interface allows employees to enter customer request details.
+
+![Input Form](screenshots/input/input_form.png)
+
+### 2. Prediction Output
+
+The application displays the predicted service team, confidence score, and employee-readable explanations.
+
+![Prediction Result](screenshots/output/prediction_result.png)
 
 ## Run the Project
 
@@ -192,7 +222,6 @@ The `evidence/` directory contains:
 - Classification performance results
 - Confusion matrix
 - Error analysis
-- Test results
 
 Validation accuracy: 82.22%
 
